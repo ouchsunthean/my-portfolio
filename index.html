@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio  - Ouch Sunthean</title>
+    <link rel="icon" type="image/png" href="https://scontent.fpnh24-1.fna.fbcdn.net/v/t39.30808-6/518302281_1791401171811162_7285785358077367147_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHwGiHa8_9YIdL32AI0YBE0nicwFkkCJeGeJzAWSQIl4dI8th01FbwkAafUh8abAjj3zNkmlKBW8EB4vzL2zG4u&_nc_ohc=yNCwaKkckTgQ7kNvwHs2ABr&_nc_oc=AdmxAwIVsH5YUEAQZ3PuXZVh5zQ9ZqznyjTJ3P2igi22ZZpadAa5FRJr5YQ7PfKqFgo&_nc_zt=23&_nc_ht=scontent.fpnh24-1.fna&_nc_gid=h9M2dUvovsA-brgPIXO3hw&oh=00_AfX5a9LPATqB3QRmuECG3ZpZNgZ2ZEM4Q1mfEsBZE4KFQA&oe=68B47957" style="position: fixed;">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">My<span class="logo-accent"> Portfolio</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title" aria-label="Hi, I'm Ouch Sunthean Web Developer">
+                    Hi, I'm <span class="name-highlight"></span> <span class="skill-highlight"></span>
+                </h1>
+                <p class="hero-description">
+                    I create stellar web experiences with modern technologies. Specializing in front-end 
+                    development, I build interfaces that are both beautiful and functional.
+                </p>
+
+                <!-- Buttons -->
+                <div class="hero-buttons">
+                    <button class="cta-button" onclick="scrollToSection('projects')" aria-label="View my projects">
+                        View My Work
+                    </button>
+                    <a href="./cv/CV.pdf" id="viewCVBtn" class="cta-button secondary">
+                        View CV
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" onclick="scrollToSection('projects')" tabindex="0" aria-label="Scroll to next section">
+            <span>Scroll</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate web developer with a keen eye for design and a love for creating 
+                        seamless user experiences. With expertise in modern web technologies, I transform 
+                        ideas into digital reality.
+                    </p>
+                    <p>
+                        When I'm not coding, you can find me exploring new technologies, contributing to 
+                        open-source projects, or sharing knowledge with the developer community.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>10</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://scontent.fpnh24-1.fna.fbcdn.net/v/t39.30808-6/518302281_1791401171811162_7285785358077367147_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHwGiHa8_9YIdL32AI0YBE0nicwFkkCJeGeJzAWSQIl4dI8th01FbwkAafUh8abAjj3zNkmlKBW8EB4vzL2zG4u&_nc_ohc=yNCwaKkckTgQ7kNvwHs2ABr&_nc_oc=AdmxAwIVsH5YUEAQZ3PuXZVh5zQ9ZqznyjTJ3P2igi22ZZpadAa5FRJr5YQ7PfKqFgo&_nc_zt=23&_nc_ht=scontent.fpnh24-1.fna&_nc_gid=h9M2dUvovsA-brgPIXO3hw&oh=00_AfX5a9LPATqB3QRmuECG3ZpZNgZ2ZEM4Q1mfEsBZE4KFQA&oe=68B47957" alt="Profile Picture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-container">
+                
+                <!-- Sidebar -->
+                <div class="skills-sidebar">
+                    <button class="skill-category-btn active" data-category="microsoft">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Microsoft Office</span>
+                    </button>                                    
+                    <button class="skill-category-btn" data-category="frontend">
+                        <i class="fas fa-code"></i>
+                        <span>Frontend</span>
+                    </button>
+                    <button class="skill-category-btn" data-category="backend">
+                        <i class="fas fa-server"></i>
+                        <span>Backend</span>
+                    </button>
+                    <button class="skill-category-btn" data-category="tools">
+                        <i class="fas fa-tools"></i>
+                        <span>Tools</span>
+                    </button>
+                    <button class="skill-category-btn" data-category="design">
+                        <i class="fas fa-paint-brush"></i>
+                        <span>Design</span>
+                    </button>
+                </div>
+
+                <!-- Content -->
+                <div class="skills-content">
+
+                    <!-- Microsoft Office -->
+                    <div class="skill-group active" id="microsoft">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-file-word"></i></div>
+                            <div class="skill-info">
+                                <h3>Microsoft Word</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 100%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+                            <div class="skill-info">
+                                <h3>Microsoft Excel</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 95%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-file-powerpoint"></i></div>
+                            <div class="skill-info">
+                                <h3>Microsoft PowerPoint</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 100%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+                            <div class="skill-info">
+                                <h3>Power BI</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 95%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-group" id="frontend">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-react"></i></div>
+                            <div class="skill-info">
+                                <h3>React</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 70%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                            <div class="skill-info">
+                                <h3>JavaScript</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
+                            <div class="skill-info">
+                                <h3>Bootstrap</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 88%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                            <div class="skill-info">
+                                <h3>CSS</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 95%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                            <div class="skill-info">
+                                <h3>HTML</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 98%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-group" id="backend">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                            <div class="skill-info">
+                                <h3>Node.js</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 75%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-php"></i></div>
+                            <div class="skill-info">
+                                <h3>PHP</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <div class="skill-info">
+                                <h3>MySQL</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-group" id="tools">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                            <div class="skill-info">
+                                <h3>Git</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-bolt"></i></div>
+                            <div class="skill-info">
+                                <h3>Vite</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 70%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                            <div class="skill-info">
+                                <h3>Terminal</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 88%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Design -->
+                    <div class="skill-group" id="design">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-figma"></i></div>
+                            <div class="skill-info">
+                                <h3>Figma</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-pen-nib"></i></div>
+                            <div class="skill-info">
+                                <h3>Adobe Illustrator</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-image"></i></div>
+                            <div class="skill-info">
+                                <h3>Adobe Photoshop</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-palette"></i></div>
+                            <div class="skill-info">
+                                <h3>UI/UX Design</h3>
+                                <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://z-p3-scontent.fpnh5-5.fna.fbcdn.net/v/t39.30808-6/539833502_1431904364830201_8259462830628800609_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeENMB68MZ99JxFIKw4zNNUFsE2RDTtXQhqwTZENO1dCGqfXfCs-MhUDCIybiC-oifVRMEdomFFocrMN4-Rfi7JN&_nc_ohc=IRaGMj_-J70Q7kNvwGgRpSz&_nc_oc=AdnaBmjD91Nnh-L-vMvpKDFCVPfnweiBfdStlZ4VR6DdFqXiF306WZFKom5YK6DPpAI&_nc_zt=23&_nc_ht=z-p3-scontent.fpnh5-5.fna&_nc_gid=rGmd3YtNgojeO2VsOX7muA&oh=00_AfYFbp_2tvs-OnApx2xa_dTKnhFjkEwJggX5zmCoxFEjxg&oe=68BE56C7" alt="Project 1">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/in/sunthean-ouch-750067381" class="project-link" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/ouchsunthean" class="project-link" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>University Platform</h3>
+                        <p>A full-stack built with HTML, CSS, Bootstrap, and JavaScript.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Bootstrap</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://z-p3-scontent.fpnh5-3.fna.fbcdn.net/v/t39.30808-6/540398728_1431904301496874_8971714153859810916_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEzBbaqzqAwEU4lItOU841Z77g7ATXjQx3vuDsBNeNDHUBW-wDEV0azVG63wjA7hgHjdMw1aapV67eAwxCQRnhX&_nc_ohc=yJUjgtELQk8Q7kNvwGeHkUS&_nc_oc=Adkhhjxzg73MSmtHrkNHC0q1zHpDUehuPazPvOxqAzT2g-ABsHnt_uFr0G84FPYkVQc&_nc_zt=23&_nc_ht=z-p3-scontent.fpnh5-3.fna&_nc_gid=DS1hRI6ZTAoPIAPIEtm7rA&oh=00_AfZ7DB4pYaf1XiEwkP7JS7jfmifPiH9t0Gul1SwGXqAwQw&oe=68BE5111" alt="Project 1">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/in/sunthean-ouch-750067381" class="project-link" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/ouchsunthean" class="project-link" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Shop</h3>
+                        <p>A e-commerce shop built with wordpress</p>
+                        <div class="project-tech">
+                            <span>WorkPress</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://z-p3-scontent.fpnh5-3.fna.fbcdn.net/v/t39.30808-6/539932945_1431904324830205_793534137776956997_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGOFCCRn2yAJ0RlN81Pd1bv0UGJzUbgX2fRQYnNRuBfZ20AbPwAz1XUmn7vNzlJ9RpOI9JS-p_tdoDFyNFbMm2z&_nc_ohc=UTUdLQ1wcg8Q7kNvwF0NT3F&_nc_oc=Adl5fR9lXEhiMNd9lCtmwIL9ULwByxe3EB3XcaGaulbFzzyVdlTbvVKxp9nlNq9ShI8&_nc_zt=23&_nc_ht=z-p3-scontent.fpnh5-3.fna&_nc_gid=UEl5MNr8y9MBMxO_19D3Bg&oh=00_AfYnL40s7ugQvqRFcbS22FSmoJDqQxfVHhDSTaK-8sYFvQ&oe=68BE3F9E" alt="Project 2">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/in/sunthean-ouch-750067381" class="project-link" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/ouchsunthean" class="project-link" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>POS Mart Management</h3>
+                        <p>A collaborative task management tool with real-time updates and team features.</p>
+                        <div class="project-tech">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://z-p3-scontent.fpnh5-3.fna.fbcdn.net/v/t39.30808-6/540263119_1431904341496870_2269229036360548454_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeENdL-AAz-PD295YzURMB09YknvazgRlNliSe9rOBGU2W7_F0HTlncoP3welvRZEBeeiKRusAqKM4MMDGtilPEa&_nc_ohc=VN6j-O78Q3cQ7kNvwHcA3u3&_nc_oc=AdkNbF50aqBUfle3F6yN49U8pI-eSvN44hWA2T1kjzTV-pG4JUKrz3QBmFkJ5tsmVB8&_nc_zt=23&_nc_ht=z-p3-scontent.fpnh5-3.fna&_nc_gid=Ft2CBu7iRsFcLRRYXpQ6WA&oh=00_AfYUPRgndQYqajYrRfzDzoow2GxomHuY_bB1P4U5P2EJVg&oe=68BE7565" alt="Project 3">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/in/sunthean-ouch-750067381" class="project-link" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/ouchsunthean" class="project-link" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>UX/UI Design Coffee App</h3>
+                        <p>A design Coffee Shop App with figma and beautiful UI.</p>
+                        <div class="project-tech">
+                            <span>figma</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm always interested in new opportunities and exciting projects. Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>suntheanouch1177@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+885 96 923 7378</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Phnom Penh, Cambodia</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/ouchsunthean" class="project-link" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/sunthean-ouch-750067381" class="project-link" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/isme_thean?igsh=MTRyeHJrOWd2bDZwbw%3D%3D&utm_source=qr" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Ouch Sunthean. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
